@@ -1,0 +1,134 @@
+[
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/drawable_avatar_circle.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/drawable/avatar_circle.xml"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/layout_auth.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/layout/auth.xml"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/drawable_ic_settings.png.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/drawable/ic_settings.png"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/drawable_donald.jpg.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/drawable/donald.jpg"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/drawable_rounded_edittext.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/drawable/rounded_edittext.xml"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/drawable_ic_channels.png.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/drawable/ic_channels.png"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/drawable_pushkin.jpg.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/drawable/pushkin.jpg"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/layout_activity_auth_tg_bot.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/layout/activity_auth_tg_bot.xml"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/drawable_ic_search.webp.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/drawable/ic_search.webp"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/layout_activity_menu_chats.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/layout/activity_menu_chats.xml"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/layout_activity_item_message.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/layout/activity_item_message.xml"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/layout_activity_chat.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/drawable_shrek.webp.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/drawable/shrek.webp"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/drawable_ic_chats.png.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/drawable/ic_chats.png"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/layout_activity_item_user.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/layout/activity_item_user.xml"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/drawable_ic_groups.png.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/drawable/ic_groups.png"
+    },
+    {
+        "merged": "com.example.projecttestmathewrima.app-debug-4:/xml_backup_rules.xml.flat",
+        "source": "com.example.projecttestmathewrima.app-main-6:/xml/backup_rules.xml"
+    }
+]
