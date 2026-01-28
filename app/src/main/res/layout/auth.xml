@@ -7,13 +7,13 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".AuthActivity"
-    android:background="@color/brown_secondary">
+    android:background="@drawable/background">
 
     <Button
         android:id="@+id/auth_tgbot"
         android:layout_width="250dp"
         android:layout_height="80dp"
-        android:layout_marginTop="36dp"
+        android:layout_marginTop="164dp"
         android:backgroundTint="@color/beige_secondary"
         android:fontFamily="sans-serif-condensed"
         android:text="Вход через TG-бота"
@@ -25,14 +25,14 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.496"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/welcome"
+        app:layout_constraintTop_toTopOf="parent"
         tools:ignore="MissingConstraints" />
 
     <Button
         android:id="@+id/auth_two"
         android:layout_width="250dp"
         android:layout_height="80dp"
-        android:layout_marginTop="12dp"
+        android:layout_marginTop="24dp"
         android:backgroundTint="@color/beige_secondary"
         android:fontFamily="sans-serif-condensed"
         android:text="Вход через MAX-бота"
@@ -51,10 +51,10 @@
         android:id="@+id/aut_three"
         android:layout_width="250dp"
         android:layout_height="80dp"
-        android:layout_marginTop="12dp"
+        android:layout_marginTop="24dp"
         android:backgroundTint="@color/beige_secondary"
         android:fontFamily="sans-serif-condensed"
-        android:text="Вход по номеру телефону"
+        android:text="Вход по номеру телефона"
         android:textAllCaps="false"
         android:textColor="@color/black"
         android:textSize="20sp"
@@ -66,17 +66,5 @@
         app:layout_constraintTop_toBottomOf="@+id/auth_two"
         tools:ignore="MissingConstraints" />
 
-    <TextView
-        android:id="@+id/welcome"
-        android:layout_width="385dp"
-        android:layout_height="53dp"
-        android:layout_marginTop="184dp"
-        android:fontFamily="sans-serif-condensed"
-        android:text="Выберите удобный способ для входа в аккаунт..."
-        android:textColor="#090000"
-        android:textSize="20dp"
-        android:textStyle="bold"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>

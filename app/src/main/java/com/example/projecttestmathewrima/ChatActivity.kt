@@ -1,5 +1,7 @@
 package com.example.projecttestmathewrima
 
+import android.annotation.SuppressLint
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
@@ -8,14 +10,16 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-
+import android.widget.ImageButton
 class ChatActivity : AppCompatActivity() {
 
     private val messages = ArrayList<Message>()
     private lateinit var adapter: ChatAdapter
 
+    @SuppressLint("WrongViewCast")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
         setContentView(R.layout.activity_chat)
 
         val chatName = intent.getStringExtra("userName")
@@ -42,5 +46,16 @@ class ChatActivity : AppCompatActivity() {
                 input.text.clear()
             }
         }
+        val buttonGoMenuChats = findViewById<ImageButton>(R.id.btnBack)
+        buttonGoMenuChats.setOnClickListener {
+            // Переход на MenuChats
+            val intent = Intent(this, MenuChats::class.java)
+            startActivity(intent)
+        }
+
+
+
+
     }
+
 }

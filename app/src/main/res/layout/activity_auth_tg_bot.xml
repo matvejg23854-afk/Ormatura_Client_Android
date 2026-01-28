@@ -7,57 +7,55 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".AuthTgBot"
-    android:background="@color/brown_secondary">
-
+    android:background="@drawable/background">
 
 
     <TextView
         android:id="@+id/welcome"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="184dp"
+        android:layout_marginTop="212dp"
         android:fontFamily="sans-serif-condensed"
-        android:text="Вы выбрали авторизацию через TG-бота"
+        android:gravity="center"
+        android:text="TG-бот"
         android:textColor="#090000"
-        android:textSize="20dp"
+        android:textSize="40dp"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.516"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.71" />
+        app:layout_constraintTop_toTopOf="parent" />
 
     <EditText
-        android:id="@+id/editTextTextPassword"
+        android:id="@+id/editTextTextPasswordUser"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="20dp"
         android:background="@drawable/rounded_edittext"
         android:ems="10"
-        android:hint="Введите пароль"
+        android:hint=" Введите пароль"
         android:inputType="textPassword"
         android:shadowColor="@color/black"
-        android:textColorHint="#000000"
         android:textSize="20sp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/editTextText"
+        app:layout_constraintTop_toBottomOf="@+id/editTextTextLogin"
         tools:ignore="MissingConstraints" />
 
     <EditText
-        android:id="@+id/editTextText"
+        android:id="@+id/editTextTextLogin"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="56dp"
+        android:layout_marginTop="28dp"
         android:background="@drawable/rounded_edittext"
         android:ems="10"
-        android:hint="Введите логин"
+        android:hint=" Введите логин"
         android:inputType="text"
         android:shadowColor="@color/black"
         android:textSize="20sp"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
 
+        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/welcome"
         tools:ignore="MissingConstraints" />
 
@@ -77,8 +75,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.496"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/editTextTextPassword"
-        app:layout_constraintVertical_bias="0.146"
-        tools:ignore="MissingConstraints"
-       />
+        app:layout_constraintTop_toBottomOf="@+id/editTextTextPasswordUser"
+        app:layout_constraintVertical_bias="0.072"
+        tools:ignore="MissingConstraints" />
 </androidx.constraintlayout.widget.ConstraintLayout>

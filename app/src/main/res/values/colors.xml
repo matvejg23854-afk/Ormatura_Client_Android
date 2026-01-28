@@ -2,7 +2,9 @@
 <resources>
     <color name="beige_secondary">#EFDABE</color>
     <color name="brown_secondary">#795548</color>
+    <color name="brown">#995C36</color>
     <color name="black">#000000</color>
+    <color name="chat_name_text">#262525</color>
 
 
 </resources>
